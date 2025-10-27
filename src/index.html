@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Analytics Tool – Joule WordPress Theme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="output.css" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      @keyframes scroll {
+        0% {
+          transform: translateX(0%);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .scroll-animation {
+        animation: scroll 20s linear infinite;
+      }
+    </style>
+  </head>
+  <body style="font-family: 'Outfit', sans-serif" class="lg:relative">
+    <div
+      class="hidden md:hidden lg:fixed lg:right-0 lg:top-[35%] lg:z-30 lg:p-2.5 lg:flex lg:flex-col lg:gap-5 lg:items-center lg:bg-white lg:rounded-tl-xl lg:rounded-bl-xl lg:shadow"
+    >
+      <div class="group border-b border-solid border-[#acaaaa]">
+        <i
+          title="KeyDesign Framework"
+          class="fa-solid fa-gear group-hover:text-[#5A63D3] transition-colors duration-500 ease-in-out"
+        ></i>
+      </div>
+      <div class="group border-b border-solid border-[#acaaaa]">
+        <i
+          title="Customer Support"
+          class="fa-solid fa-life-ring group-hover:text-[#5A63D3] transition-colors duration-500 ease-in-out"
+        ></i>
+      </div>
+      <div class="group border-b border-solid border-[#acaaaa]">
+        <i
+          title="Read Documentation"
+          class="fa-solid fa-file-invoice group-hover:text-[#5A63D3] transition-colors duration-500 ease-in-out"
+        ></i>
+      </div>
+      <div class="group border-b border-solid border-[#acaaaa]">
+        <i
+          title="User Community"
+          class="fa-regular fa-circle-user group-hover:text-[#5A63D3] transition-colors duration-500 ease-in-out"
+        ></i>
+      </div>
+      <div class="group border-b border-solid border-[#acaaaa]">
+        <i
+          title="Purchase Joule"
+          class="fa-solid fa-cart-shopping group-hover:text-[#5A63D3] transition-colors duration-500 ease-in-out"
+        ></i>
+      </div>
+    </div>
+
+    <header class="border border-[#edf2f7] border-solid" id="header">
+      <div
+        class="flex justify-between items-center px-2.5 lg:max-w-[1250px] lg:mx-auto lg:justify-start lg:py-2.5"
+      >
+        <img
+          class="p-2.5"
+          src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/09/joule-logo.svg"
+          alt="logo"
+        />
+
+        <ul
+          class="hidden lg:flex lg:items-center lg:gap-9 lg:text-[#64748B] lg:px-2.5 lg:ml-[15px] mr-[122.5px]"
+        >
+          <li class="lg:hover:text-black lg:cursor-pointer">Features</li>
+          <li class="lg:hover:text-black lg:cursor-pointer">Pricing</li>
+          <li class="lg:hover:text-black lg:cursor-pointer">Resources</li>
+          <li class="lg:hover:text-black lg:cursor-pointer">Help</li>
+          <li class="lg:hover:text-black lg:cursor-pointer">Contact</li>
+        </ul>
+
+        <div class="hidden lg:flex lg:p-2.5 lg:gap-2.5 lg:font-medium lg:ml-56">
+          <div
+            class="lg:px-[19px] lg:py-3 lg:text-[#5A63D3] lg:border lg:border-solid lg:border-[#5A63D3] lg:rounded-xl lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-[#5A63D3] lg:hover:text-white"
+          >
+            <a
+              href="https://joule.keydesign.xyz/ai-analytics-tool/request-demo/"
+              >Request demo</a
+            >
+          </div>
+
+          <div
+            class="lg:border lg:border-transparent lg:px-5 lg:py-3 lg:bg-[#5A63D3] lg:text-white lg:rounded-xl lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-white lg:hover:text-[#5A63D3] lg:hover:border lg:hover:border-[#5A63D3]"
+          >
+            <button>Contact sales</button>
+          </div>
+        </div>
+
+        <div class="block px-2.5 text-xl lg:hidden">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <section
+      class="bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-pattern.svg')]w-full h-full bg-no-repeat bg-cover bg-center"
+    >
+      <div
+        class="pt-[30px] pb-10 md:pt-20 md:pb-[100px] lg:max-w-[1250px] lg:mx-auto"
+      >
+        <div
+          class="p-2.5 grid grid-cols-1 gap-[25px] md:grid-cols-2 md:mb-[90px] lg:gap-[30px]"
+        >
+          <div
+            class="p-2.5 flex flex-col justify-center items-start gap-[30px] lg:gap-10"
+          >
+            <div>
+              <h6
+                class="inline-block px-3 py-2 mb-[22px] bg-[#EFEFFB] text-[#5A63D3] rounded"
+              >
+                Smarter Sales Insights
+              </h6>
+              <h1
+                class="text-[32px] font-medium leading-[38.4px] mb-[22px] md:text-[44px] md:leading-[52.8px] lg:text-[64px] lg:leading-[76.8px]"
+              >
+                <span
+                  class="shadow-[inset_0_-11px_0_0_#EFEFFB] md:shadow-[inset_0_-13px_0_0_#EFEFFB] lg:shadow-[inset_0_-15px_0_0_#EFEFFB]"
+                  >Analytics</span
+                >
+                that drive better decisions
+              </h1>
+              <p
+                class="leading-7 text-[#64748B] lg:text-xl lg:leading-[35px] lg:pr-32"
+              >
+                Streamline your sales team's tasks and optimize daily operations
+                for higher performance.
+              </p>
+            </div>
+
+            <button
+              class="px-6 py-4 bg-[#5A63D3] text-white rounded-xl text-[15px] font-medium border border-transparent lg:transition-all lg:duration-400 lg:ease-in-out lg:hover:bg-white lg:hover:text-[#5A63D3] lg:hover:border lg:border-[#5A63D3]"
+            >
+              <a href="https://joule.keydesign.xyz/ai-analytics-tool/pricing/">
+                Get started
+              </a>
+            </button>
+          </div>
+
+          <div
+            class="mx-2.5 p-3 border border-solid border-[#edf2f7] rounded-xl md:h-[315px] lg:h-auto"
+          >
+            <div
+              class="px-7 pt-7 bg-[#EFEFFB] rounded-xl lg:flex lg:justify-center lg:px-0"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-hero.png"
+                alt="Sales Analytics"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="hidden md:block overflow-hidden w-full py-4 bg-white">
+          <div
+            class="flex scroll-animation w-fit whitespace-nowrap md:gap-20 lg:gap-28"
+          >
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-1.svg"
+                alt="logo-1"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-2.svg"
+                alt="logo-2"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-3.svg"
+                alt="logo-3"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-4.svg"
+                alt="logo-4"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-5.svg"
+                alt="logo-5"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-6.svg"
+                alt="logo-6"
+                class="h-full"
+              />
+            </div>
+
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-1.svg"
+                alt="logo-1"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-2.svg"
+                alt="logo-2"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-3.svg"
+                alt="logo-3"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-4.svg"
+                alt="logo-4"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-5.svg"
+                alt="logo-5"
+                class="h-full"
+              />
+            </div>
+            <div class="h-10 shrink-0">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/logo-6.svg"
+                alt="logo-6"
+                class="h-full"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-pattern.svg')] w-full h-full bg-center bg-[#141A3E] px-2.5 py-10 lg:pt-20 lg:pb-[100px]"
+    >
+      <div
+        class="flex flex-col justify-center items-center md:gap-8 lg:max-w-[1250px] lg:mx-auto"
+      >
+        <div class="p-2.5 mb-5 md:text-center">
+          <h2
+            class="mb-3 text-white text-[26px] font-medium leading-8 md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+          >
+            <span
+              class="shadow-[inset_0_-8px_0_0_#cdced33b] md:shadow-[inset_0_-10px_0_0_#cdced33b] lg:shadow-[inset_0_-12px_0_0_#cdced33b]"
+              >Essential</span
+            >
+            tools to drive sales
+          </h2>
+          <p
+            class="text-white/75 leading-7 md:max-w-[400px] md:mx-auto lg:text-[18px] lg:leading-[31.8px]"
+          >
+            Discover powerful features designed to streamline workflows and
+            boost team productivity.
+          </p>
+        </div>
+
+        <div
+          class="px-2.5 flex flex-col justify-center items-center gap-5 md:flex-row"
+        >
+          <div
+            class="p-5 bg-[linear-gradient(to_bottom,_#2a3165,_#1d2346)] rounded-2xl lg:p-10 lg:text-center"
+          >
+            <div
+              class="hidden md:hidden lg:block lg:w-[325px] lg:h-[200px] lg:bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-4.png')] lg:bg-cover lg:bg-center lg:bg-no-repeat"
+            ></div>
+            <div class="lg:px-[25px]">
+              <p class="text-[#5A63D3] mb-2.5">Boost productivity</p>
+              <h5 class="text-white font-medium mb-3">Maximize engagement</h5>
+              <p class="text-[#FFFFFF99] text-[15px] leading-[26.25px]">
+                Streamline your sales team's tasks and optimize daily operations
+                for higher performance and better outcomes.
+              </p>
+            </div>
+          </div>
+          <div
+            class="p-5 bg-[linear-gradient(to_bottom,_#2a3165,_#1d2346)] rounded-2xl lg:p-10 lg:text-center"
+          >
+            <div
+              class="hidden md:hidden lg:block lg:w-[325px] lg:h-[200px] lg:bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-5.png')] lg:bg-cover lg:bg-center lg:bg-no-repeat"
+            ></div>
+            <div class="lg:px-[25px]">
+              <p class="text-[#5A63D3] mb-2.5">Seamless integrations</p>
+              <h5 class="text-white font-medium mb-3">
+                Connect with 500+ Apps
+              </h5>
+              <p class="text-[#FFFFFF99] text-[15px] leading-[26.25px]">
+                Expand your reach by effortlessly syncing with over 500 popular
+                apps and tools for unmatched connectivity.
+              </p>
+            </div>
+          </div>
+          <div
+            class="p-5 bg-[linear-gradient(to_bottom,_#2a3165,_#1d2346)] rounded-2xl lg:p-10 lg:text-center"
+          >
+            <div
+              class="hidden md:hidden lg:block lg:w-[325px] lg:h-[200px] lg:bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-6.png')] lg:bg-cover lg:bg-center lg:bg-no-repeat"
+            ></div>
+            <div class="lg:px-[25px]">
+              <p class="text-[#5A63D3] mb-2.5">Real-time insights</p>
+              <h5 class="text-white font-medium mb-3">
+                Get an instant overview
+              </h5>
+              <p class="text-[#FFFFFF99] text-[15px] leading-[26.25px]">
+                Access real-time dashboards and detailed sales data for a clear
+                picture of performance at any moment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-[30px] pb-10 md:pt-0 md:pb-[100px]">
+      <ul
+        class="sticky top-0 z-20 bg-white hidden md:flex md:justify-center md:items-center md:gap-16 md:border md:border-[#edf2f7] md:border-solid md:font-medium lg:text-[18px] lg:gap-60"
+      >
+        <li
+          class="md:py-[26px] md:px-[30px] md:hover:text-[#5A63D3] md:transition-colors md:duration-800 md:ease-in-out md:active:border-b-2 md:border-[#5A63D3]"
+        >
+          <a href="#section1"
+            ><i class="fa-solid fa-chart-pie md:mr-3"></i
+            ><span>Sales Performance</span></a
+          >
+        </li>
+
+        <li
+          class="md:py-[26px] md:px-[30px] md:hover:text-[#5A63D3] md:transition-colors md:duration-800 md:ease-in-out md:active:border-b-2 md:border-[#5A63D3]"
+        >
+          <a href="#section2"
+            ><i class="fa-solid fa-rocket md:mr-3"></i
+            ><span>AI Integration</span></a
+          >
+        </li>
+
+        <li
+          class="md:py-[26px] md:px-[30px] md:hover:text-[#5A63D3] md:transition-colors md:duration-800 md:ease-in-out md:active:border-b-2 md:border-[#5A63D3]"
+        >
+          <a href="#section3"
+            ><i class="fa-solid fa-magnifying-glass-plus md:mr-3"></i
+            ><span>Unified Tools</span></a
+          >
+        </li>
+      </ul>
+
+      <div class="lg:max-w-[1250px] lg:mx-auto">
+        <div
+          id="section1"
+          class="p-2.5 grid grid-cols-1 gap-[25px] md:pt-28 md:grid-cols-2 md:mb-[90px] lg:gap-[30px]"
+        >
+          <div
+            class="p-2.5 flex flex-col justify-center items-start gap-[30px] lg:gap-10"
+          >
+            <div>
+              <h6
+                class="inline-block px-3 py-2 mb-[22px] bg-[#EFEFFB] text-[#5A63D3] rounded"
+              >
+                Sales Performance
+              </h6>
+              <h1
+                class="text-[26px] font-medium leading-[31.2px] mb-[22px] md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+              >
+                <span
+                  class="shadow-[inset_0_-11px_0_0_#EFEFFB] md:shadow-[inset_0_-13px_0_0_#EFEFFB] lg:shadow-[inset_0_-15px_0_0_#EFEFFB]"
+                  >Track</span
+                >
+                and understand key metrics effortlessly
+              </h1>
+              <p
+                class="leading-7 text-[#64748B] lg:text-[18px] lg:leading-[31.5px] lg:pr-32"
+              >
+                Monitor sales performance with advanced tools to uncover trends,
+                improve strategy, and maximize team effectiveness.
+              </p>
+            </div>
+
+            <button
+              class="px-6 py-4 text-[#5A63D3] bg-white rounded-xl text-[15px] font-medium border border-[#5A63D3] border-solid lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-[#5A63D3] lg:hover:text-white"
+            >
+              <a href="https://joule.keydesign.xyz/ai-analytics-tool/features/">
+                Get started
+              </a>
+            </button>
+          </div>
+
+          <div
+            class="mx-2.5 p-3 border border-solid border-[#edf2f7] rounded-xl md:h-[315px] lg:h-auto"
+          >
+            <div
+              class="px-7 pt-7 bg-[#EFEFFB] rounded-xl lg:flex lg:justify-center lg:px-0"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-1.png"
+                alt="joule-analytics-1"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="section2"
+          class="p-2.5 grid grid-cols-1 gap-[25px] md:grid-cols-2 md:mb-[90px] lg:gap-[30px]"
+        >
+          <div
+            class="p-2.5 flex flex-col justify-center items-start gap-[30px] lg:gap-10 lg:order-2"
+          >
+            <div>
+              <h6
+                class="inline-block px-3 py-2 mb-[22px] bg-[#EFEFFB] text-[#5A63D3] rounded"
+              >
+                AI Integration
+              </h6>
+              <h1
+                class="text-[26px] font-medium leading-[31.2px] mb-[22px] md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+              >
+                <span
+                  class="shadow-[inset_0_-11px_0_0_#EFEFFB] md:shadow-[inset_0_-13px_0_0_#EFEFFB] lg:shadow-[inset_0_-15px_0_0_#EFEFFB]"
+                  >Use AI</span
+                >
+                to predict sales outcomes
+              </h1>
+              <p
+                class="leading-7 text-[#64748B] lg:text-[18px] lg:leading-[31.5px] lg:pr-32"
+              >
+                Leverage AI-powered analytics to anticipate sales opportunities,
+                minimize risks, and drive better decisions for sustained growth.
+              </p>
+            </div>
+
+            <button
+              class="px-6 py-4 text-[#5A63D3] bg-white rounded-xl text-[15px] font-medium border border-[#5A63D3] border-solid lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-[#5A63D3] lg:hover:text-white"
+            >
+              <a href="https://joule.keydesign.xyz/ai-analytics-tool/features/">
+                Get started
+              </a>
+            </button>
+          </div>
+
+          <div
+            class="mx-2.5 p-3 border border-solid border-[#edf2f7] rounded-xl md:h-[315px] lg:h-auto lg:order-1"
+          >
+            <div
+              class="px-7 pt-7 bg-[#EFEFFB] rounded-xl lg:flex lg:justify-center lg:px-0"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-2.png"
+                alt="joule-analytics-2"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="section3"
+          class="p-2.5 grid grid-cols-1 gap-[25px] md:grid-cols-2 md:mb-[90px] lg:gap-[30px]"
+        >
+          <div
+            class="p-2.5 flex flex-col justify-center items-start gap-[30px] lg:gap-10"
+          >
+            <div>
+              <h6
+                class="inline-block px-3 py-2 mb-[22px] bg-[#EFEFFB] text-[#5A63D3] rounded"
+              >
+                Unified Tools
+              </h6>
+              <h1
+                class="text-[26px] font-medium leading-[31.2px] mb-[22px] md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+              >
+                <span
+                  class="shadow-[inset_0_-11px_0_0_#EFEFFB] md:shadow-[inset_0_-13px_0_0_#EFEFFB] lg:shadow-[inset_0_-15px_0_0_#EFEFFB]"
+                  >One platform</span
+                >
+                for your sales operations
+              </h1>
+              <p
+                class="leading-7 text-[#64748B] lg:text-[18px] lg:leading-[31.5px] lg:pr-32"
+              >
+                Monitor sales performance with advanced tools to uncover trends,
+                improve strategy, and maximize team effectiveness.
+              </p>
+            </div>
+
+            <button
+              class="px-6 py-4 text-[#5A63D3] bg-white rounded-xl text-[15px] font-medium border border-[#5A63D3] border-solid lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-[#5A63D3] lg:hover:text-white"
+            >
+              <a href="https://joule.keydesign.xyz/ai-analytics-tool/features/">
+                Get started
+              </a>
+            </button>
+          </div>
+
+          <div
+            class="mx-2.5 p-3 border border-solid border-[#edf2f7] rounded-xl md:h-[315px] lg:h-auto"
+          >
+            <div
+              class="px-7 pt-7 bg-[#EFEFFB] rounded-xl lg:flex lg:justify-center lg:px-0"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-3.png"
+                alt="joule-analytics-3"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#fafafc] px-2.5 py-[30px] md:pt-[100px] md:pb-[100px]">
+      <div
+        class="flex flex-col justify-center items-center gap-[30px] lg:gap-14"
+      >
+        <div class="px-2.5 md:text-center md:mx-[105px]">
+          <h6
+            class="inline-block px-3 py-2 mb-[22px] bg-[#EFEFFB] text-[#5A63D3] rounded"
+          >
+            Tailored Analytics
+          </h6>
+          <h1
+            class="text-[26px] font-medium leading-[31.2px] mb-[22px] md:text-[34px] md:leading-[40.8px] md:mb-[12px] lg:text-[48px] lg:leading-[57.6px]"
+          >
+            Analytics for
+            <span
+              class="shadow-[inset_0_-11px_0_0_#EFEFFB] md:shadow-[inset_0_-13px_0_0_#EFEFFB] lg:shadow-[inset_0_-15px_0_0_#EFEFFB]"
+              >large-scale</span
+            >
+            needs
+          </h1>
+          <p
+            class="leading-7 text-[#64748B] lg:text-[18px] lg:leading-[31.5px] lg:px-[300px]"
+          >
+            Scale your operations with secure, adaptable solutions that grow
+            alongside your business and ensure success.
+          </p>
+        </div>
+
+        <div
+          class="px-2.5 grid grid-cols-1 gap-5 md:grid-cols-3 lg:max-w-[1250px] lg:mx-auto lg:gap-[30px]"
+        >
+          <div
+            class="bg-white rounded-xl p-5 shadow md:order-1 group lg:transition-transform lg:duration-400 lg:hover:-translate-y-2"
+          >
+            <div
+              class="inline-block p-[18px] mb-[30px] rounded-2xl bg-[#FAFAFC] transition-colors duration-400 lg:group-hover:bg-[#EFEFFB]"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-icon-1.svg"
+                alt="joule-icon-1"
+              />
+            </div>
+            <h5 class="font-medium mb-2.5 lg:text-[18px]">Top data startups</h5>
+            <p
+              class="text-[14px] text-[#64748B] leading-[24.5px] lg:text-[16px] lg:leading-7 lg:pr-[11px]"
+            >
+              Trusted by leading startups to deliver actionable insights and
+              unparalleled performance analytics.
+            </p>
+          </div>
+
+          <div
+            class="bg-white rounded-xl p-5 shadow md:order-4 group lg:transition-transform lg:duration-400 lg:hover:-translate-y-2"
+          >
+            <div
+              class="inline-block p-[18px] mb-[30px] rounded-2xl bg-[#FAFAFC] transition-colors duration-400 lg:group-hover:bg-[#EFEFFB]"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-icon-4.svg"
+                alt="joule-icon-4"
+              />
+            </div>
+            <h5 class="font-medium mb-2.5 lg:text-[18px]">Privacy focused</h5>
+            <p
+              class="text-[14px] text-[#64748B] leading-[24.5px] lg:text-[16px] lg:leading-7 lg:pr-[11px]"
+            >
+              Designed with robust privacy features to keep your sensitive
+              business data secure and compliant.
+            </p>
+          </div>
+
+          <div
+            class="bg-white rounded-xl p-5 shadow md:order-2 group lg:transition-transform lg:duration-400 lg:hover:-translate-y-2"
+          >
+            <div
+              class="inline-block p-[18px] mb-[30px] rounded-2xl bg-[#FAFAFC] transition-colors duration-400 lg:group-hover:bg-[#EFEFFB]"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-icon-2.svg"
+                alt="joule-icon-2"
+              />
+            </div>
+            <h5 class="font-medium mb-2.5 lg:text-[18px]">
+              Product analytics tool
+            </h5>
+            <p
+              class="text-[14px] text-[#64748B] leading-[24.5px] lg:text-[16px] lg:leading-7 lg:pr-[11px]"
+            >
+              Gain valuable product data to better understand user behavior and
+              refine your sales and marketing strategies.
+            </p>
+          </div>
+
+          <div
+            class="bg-white rounded-xl p-5 shadow md:order-5 group lg:transition-transform lg:duration-400 lg:hover:-translate-y-2"
+          >
+            <div
+              class="inline-block p-[18px] mb-[30px] rounded-2xl bg-[#FAFAFC] transition-colors duration-400 lg:group-hover:bg-[#EFEFFB]"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-icon-5.svg"
+                alt="joule-icon-5"
+              />
+            </div>
+            <h5 class="font-medium mb-2.5 lg:text-[18px]">Unified tools</h5>
+            <p
+              class="text-[14px] text-[#64748B] leading-[24.5px] lg:text-[16px] lg:leading-7 lg:pr-[11px]"
+            >
+              Enhance flexibility by integrating your platform with popular
+              applications for better workflows and team collaboration.
+            </p>
+          </div>
+
+          <div
+            class="bg-white rounded-xl p-5 shadow md:order-3 group lg:transition-transform lg:duration-400 lg:hover:-translate-y-2"
+          >
+            <div
+              class="inline-block p-[18px] mb-[30px] rounded-2xl bg-[#FAFAFC] transition-colors duration-400 lg:group-hover:bg-[#EFEFFB]"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-icon-3.svg"
+                alt="joule-icon-3"
+              />
+            </div>
+            <h5 class="font-medium mb-2.5 lg:text-[18px]">
+              Best value for price
+            </h5>
+            <p
+              class="text-[14px] text-[#64748B] leading-[24.5px] lg:text-[16px] lg:leading-7 lg:pr-[11px]"
+            >
+              Affordable pricing for enterprise-grade tools ensures a high
+              return on investment for all your sales initiatives.
+            </p>
+          </div>
+
+          <div
+            class="bg-white rounded-xl p-5 shadow md:order-6 group lg:transition-transform lg:duration-400 lg:hover:-translate-y-2"
+          >
+            <div
+              class="inline-block p-[18px] mb-[30px] rounded-2xl bg-[#FAFAFC] transition-colors duration-400 lg:group-hover:bg-[#EFEFFB]"
+            >
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-icon-6.svg"
+                alt="joule-icon-6"
+              />
+            </div>
+            <h5 class="font-medium mb-2.5 lg:text-[18px]">Momentum leader</h5>
+            <p
+              class="text-[14px] text-[#64748B] leading-[24.5px] lg:text-[16px] lg:leading-7 lg:pr-[11px]"
+            >
+              Recognized as a market leader in sales analytics, trusted by
+              companies to deliver real business results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-pattern.svg')] w-full h-full bg-center bg-[#141A3E] px-2.5 py-10 lg:pt-20 lg:pb-[100px]"
+    >
+      <div
+        class="flex flex-col justify-center items-center md:gap-8 lg:max-w-[1250px] lg:mx-auto"
+      >
+        <div
+          class="p-2.5 mb-5 md:text-center md:max-w-[460px] md:mx-auto lg:max-w-[800px]"
+        >
+          <h2
+            class="mb-3 text-white text-[26px] font-medium leading-8 md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+          >
+            Over
+            <span
+              class="shadow-[inset_0_-8px_0_0_#cdced33b] md:shadow-[inset_0_-10px_0_0_#cdced33b] lg:shadow-[inset_0_-12px_0_0_#cdced33b]"
+              >500 integrations</span
+            >
+            for unmatched flexibility and power
+          </h2>
+          <p
+            class="text-white/75 leading-7 md:px-[55px] lg:text-[18px] lg:leading-[31.8px] lg:px-[160px]"
+          >
+            Joule connects with your favorite tools to create a seamless
+            ecosystem for your sales operations.
+          </p>
+        </div>
+
+        <div class="px-2.5 flex flex-col md:flex-row">
+          <div
+            class="px-2.5 py-10 bg-[#0F132E] text-white rounded-t-2xl md:flex md:flex-col md:py-2.5 md:basis-[375px] md:rounded-bl-2xl md:rounded-tr-none lg:basis-[504px]"
+          >
+            <div class="md:flex md:flex-col">
+              <h4
+                class="p-2.5 text-[18px] font-medium leading-[25.92px] md:text-2xl md:leading-[34.56px] md:text-[#FFFFFF99] lg:p-10"
+              >
+                Give your team the tools they need to deliver experiences that
+                convert, every time.
+              </h4>
+            </div>
+
+            <div
+              class="hidden md:block md:bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-analytics-bg-1.svg')] md:bg-no-repeat md:bg-center md:bg-cover md:h-[320px] md:mt-auto"
+            ></div>
+          </div>
+
+          <div
+            class="px-5 pt-10 pb-5 bg-[#1d2346] flex flex-col gap-2 rounded-b-2xl md:py-5 md:rounded-tl-none md:rounded-bl-none md:rounded-tr-2xl lg:flex-row lg:p-10 lg:basis-[696px]"
+          >
+            <div class="flex flex-col gap-5 lg:basis-[375px]">
+              <div>
+                <h3
+                  class="text-[18px] font-medium mb-3 text-white md:text-2xl md:leading-[30px] lg:text-[38px] lg:leading-[47.5px]"
+                >
+                  Integrate in a snap with all your tools
+                </h3>
+                <p class="leading-7 text-[#FFFFFF99]">
+                  Quickly connect with the tools your team relies on daily.
+                </p>
+              </div>
+
+              <div class="inline-block mb-5 lg:mt-auto">
+                <button
+                  class="px-4 py-3 bg-[#5A63D3] text-white rounded-2xl font-medium lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-white lg:hover:text-[#0F132E]"
+                >
+                  Explore integrations
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="grid grid-cols-1 gap-2 md:grid-cols-2 md:grid-rows-3 md:gap-3 lg:basis-[240px] lg:py-10"
+            >
+              <div class="p-[15px] bg-[#0F132E] rounded-xl">
+                <img
+                  src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/ruby.svg"
+                  alt="ruby"
+                />
+                <h5 class="text-[14px] text-white mt-10">Ruby</h5>
+              </div>
+              <div class="p-[15px] bg-[#0F132E] rounded-xl">
+                <img
+                  src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/cake-php.svg"
+                  alt="cake-php"
+                />
+                <h5 class="text-[14px] text-white mt-10">Cakephp</h5>
+              </div>
+              <div class="p-[15px] bg-[#0F132E] rounded-xl">
+                <img
+                  src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/atom.svg"
+                  alt="atom"
+                />
+                <h5 class="text-[14px] text-white mt-10">React</h5>
+              </div>
+              <div class="p-[15px] bg-[#0F132E] rounded-xl">
+                <img
+                  src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/python.svg"
+                  alt="python"
+                />
+                <h5 class="text-[14px] text-white mt-10">Python</h5>
+              </div>
+              <div class="p-[15px] bg-[#0F132E] rounded-xl">
+                <img
+                  src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/docker.svg"
+                  alt="docker"
+                />
+                <h5 class="text-[14px] text-white mt-10">Docker</h5>
+              </div>
+              <div class="p-[15px] bg-[#0F132E] rounded-xl">
+                <img
+                  src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/node-js.svg"
+                  alt="node-js"
+                />
+                <h5 class="text-[14px] text-white mt-10">Node JS</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#fafafc] px-2.5 py-[30px] md:pt-[100px] md:pb-[100px]">
+      <div class="flex flex-col lg:max-w-[1250px] lg:mx-auto">
+        <div
+          class="p-2.5 flex flex-col justify-center items-start gap-[30px] md:flex-row md:justify-between md:items-center lg:gap-10"
+        >
+          <div class="md:basis-[420px] lg:basis-[500px]">
+            <h6
+              class="inline-block px-3 py-2 mb-[22px] bg-[#EFEFFB] text-[#5A63D3] rounded"
+            >
+              Real Results
+            </h6>
+            <h1
+              class="text-[26px] font-medium leading-[31.2px] mb-[22px] md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+            >
+              Join
+              <span
+                class="shadow-[inset_0_-11px_0_0_#EFEFFB] md:shadow-[inset_0_-13px_0_0_#EFEFFB] lg:shadow-[inset_0_-15px_0_0_#EFEFFB]"
+                >happy</span
+              >
+              customers
+            </h1>
+            <p
+              class="leading-7 text-[#64748B] lg:text-[18px] lg:leading-[31.5px]"
+            >
+              Hear from real users about how Joule transformed their sales
+              strategies and helped them achieve remarkable results.
+            </p>
+          </div>
+
+          <button
+            class="px-6 py-4 text-[#5A63D3] bg-white rounded-xl text-[15px] font-medium border border-[#5A63D3] border-solid lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-[#5A63D3] lg:hover:text-white"
+          >
+            <a href="https://joule.keydesign.xyz/ai-analytics-tool/features/">
+              See case studies
+            </a>
+          </button>
+        </div>
+
+        <div class="px-2.5 grid grid-cols-1 gap-5 md:grid-cols-3 lg:gap-[30px]">
+          <div class="p-5 bg-white rounded-2xl lg:p-[30px]">
+            <div class="border-b border-solid border-[#d8dee2] pb-5">
+              <h2
+                class="text-2xl font-medium text-[#060B25] md:text-[28px] lg:text-[32px]"
+              >
+                + 60 %
+              </h2>
+              <h3 class="text-[#64748b] text-[14px] lg:text-[16px]">
+                Faster deal closure
+              </h3>
+            </div>
+            <p
+              class="text-[#060B25] leading-[25.6px] py-5 lg:text-[18px] lg:leading-[28.8px]"
+            >
+              Joule's AI capabilities have our reporting process, saving us
+              countless hours each week. The accuracy and depth of the analytics
+              are impressive.
+            </p>
+            <div class="flex flex-row gap-2.5 items-center">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/avatar-1.jpg"
+                alt="avatar-1"
+              />
+              <div>
+                <p class="font-medium">James Patel</p>
+                <p class="text-[#64748b]">Founder & CEO</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 bg-white rounded-2xl lg:p-[30px]">
+            <div class="border-b border-solid border-[#d8dee2] pb-5">
+              <h2
+                class="text-2xl font-medium text-[#060B25] md:text-[28px] lg:text-[32px]"
+              >
+                + 90 %
+              </h2>
+              <h3 class="text-[#64748b] text-[14px] lg:text-[16px]">
+                Raise in predictive analysis
+              </h3>
+            </div>
+            <p
+              class="text-[#060B25] leading-[25.6px] py-5 lg:text-[18px] lg:leading-[28.8px]"
+            >
+              Using Joule has significantly improved our marketing strategies by
+              highlighting trends we never noticed before. The real-time
+              insights are simply invaluable.
+            </p>
+            <div class="flex flex-row gap-2.5 items-center">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/avatar-2.jpg"
+                alt="avatar-2"
+              />
+              <div>
+                <p class="font-medium">Safaa Sampson</p>
+                <p class="text-[#64748b]">Data Scientist</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 bg-white rounded-2xl lg:p-[30px]">
+            <div class="border-b border-solid border-[#d8dee2] pb-5">
+              <h2
+                class="text-2xl font-medium text-[#060B25] md:text-[28px] lg:text-[32px]"
+              >
+                + 35 %
+              </h2>
+              <h3 class="text-[#64748b] text-[14px] lg:text-[16px]">
+                Revenue growth
+              </h3>
+            </div>
+            <p
+              class="text-[#060B25] leading-[25.6px] py-5 lg:text-[18px] lg:leading-[28.8px]"
+            >
+              Joule has transformed the way we analyze our data, providing
+              insights in seconds. It's like having a dedicated data scientist
+              on our team 24/7.
+            </p>
+            <div class="flex flex-row gap-2.5 items-center">
+              <img
+                src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/avatar-1.jpg"
+                alt="avatar-1"
+              />
+              <div>
+                <p class="font-medium">Frederic Hill</p>
+                <p class="text-[#64748b]">Data Analyst</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="px-5 pt-[30px] pb-10 md:pt-20 md:pb-[100px] lg:max-w-[1250px] lg:mx-auto"
+    >
+      <div
+        class="bg-[url('https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/11/joule-pattern.svg')] w-full h-full bg-no-repeat bg-cover bg-center bg-[#5A63D3] px-2.5 py-10 rounded-2xl md:text-center md:px-5 md:py-[50px]"
+      >
+        <div
+          class="p-2.5 flex flex-col justify-center items-start gap-[30px] lg:gap-10 lg:max-w-[650px] lg:mx-auto"
+        >
+          <div>
+            <h6
+              class="inline-block px-3 py-2 mb-[22px] bg-[#FFFFFF1A] text-white rounded"
+            >
+              Start Today
+            </h6>
+            <h1
+              class="text-white text-[26px] font-medium leading-[31.2px] mb-[22px] md:text-[34px] md:leading-[40.8px] lg:text-[48px] lg:leading-[57.6px]"
+            >
+              Join today for quick, actionable insights
+            </h1>
+            <p
+              class="leading-7 text-[#FFFFFFBF] md:px-[100px] lg:text-[18px] lg:leading-[31.5px] lg:px-[55px]"
+            >
+              Try Joule today and unlock a platform built to empower your sales
+              team and maximize their performance.
+            </p>
+          </div>
+
+          <div class="mx-auto">
+            <button
+              class="px-6 py-4 bg-white text-[#5A63D3] rounded-xl text-[15px] font-medium lg:py-[19px] lg:text-[18px]"
+            >
+              <a href="https://joule.keydesign.xyz/ai-analytics-tool/pricing/">
+                Get started
+              </a>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="p-2.5 flex flex-col gap-5 lg:max-w-[1250px] lg:mx-auto">
+      <div class="pt-[30px] pb-5 flex flex-col gap-2.5 md:flex-row md:gap-0">
+        <div class="p-2.5 md:basis-[243px] lg:basis-[445px]">
+          <img
+            class="lg:cursor-pointer"
+            src="https://joule.keydesign.xyz/ai-analytics-tool/wp-content/uploads/sites/2/2024/09/joule-logo.svg"
+            alt="joule-logo"
+          />
+          <p
+            class="mt-5 text-[14px] leading-[24.5px] text-[#64748B] lg:text-[16px] lg:leading-7 lg:pr-[90px]"
+          >
+            Joule is an advanced AI Startup Software WordPress theme designed
+            for tech enthusiasts.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 gap-2.5 md:grid-cols-4 lg:ml-[40px] lg:gap-20"
+        >
+          <div class="p-2.5">
+            <h5 class="text-[#64748B] font-medium mb-5 lg:text-[18px]">
+              Features
+            </h5>
+            <ul
+              class="text-[14px] leading-[22.5px] text-[#060B25] lg:text-[16px] lg:leading-[25.6px]"
+            >
+              <li
+                class="pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="https://keydesign.xyz/page-builder/">Page builder</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="https://keydesign.xyz/theme-options/">Theme options</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="https://keydesign.xyz/theme-builder/">Theme builder</a>
+              </li>
+              <li
+                class="lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="https://keydesign.xyz/template-library/"
+                  >Template library</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="p-2.5">
+            <h5 class="text-[#64748B] font-medium mb-5 lg:text-[18px]">
+              Resources
+            </h5>
+            <ul
+              class="text-[14px] leading-[22.5px] text-[#060B25] lg:text-[16px] lg:leading-[25.6px]"
+            >
+              <li
+                class="pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="https://keydesign.ticksy.com/">Support center</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="https://docs.keydesign.xyz/">Documentation</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Community</a>
+              </li>
+              <li
+                class="lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Hosting</a>
+              </li>
+            </ul>
+          </div>
+          <div class="p-2.5">
+            <h5 class="text-[#64748B] font-medium mb-5 lg:text-[18px]">
+              Company
+            </h5>
+            <ul
+              class="text-[14px] leading-[22.5px] text-[#060B25] lg:text-[16px] lg:leading-[25.6px]"
+            >
+              <li
+                class="pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">About us</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Latest news</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Contact us</a>
+              </li>
+              <li
+                class="lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Resources</a>
+              </li>
+            </ul>
+          </div>
+          <div class="p-2.5">
+            <h5 class="text-[#64748B] font-medium mb-5 lg:text-[18px]">
+              Social
+            </h5>
+            <ul
+              class="text-[14px] leading-[22.5px] text-[#060B25] lg:text-[16px] lg:leading-[25.6px]"
+            >
+              <li
+                class="pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Behance</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Dribbble</a>
+              </li>
+              <li
+                class="mt-[5px] pb-[5px] lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Facebook</a>
+              </li>
+              <li
+                class="lg:hover:text-[#5A63D3] transition-all duration-500 ease-in-out"
+              >
+                <a href="#">Instagram</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="pt-[30px] pb-2.5 border-t border-solid border-[#EDF2F7] flex flex-col gap-0 md:flex-row md:justify-between md:items-center"
+      >
+        <p
+          class="p-2.5 text-[14px] leading-[24.5px] text-[#64748b] lg:text-[16px]"
+        >
+          © Joule WordPress Theme. All Rights Reserved.
+        </p>
+        <ul class="p-2.5 flex">
+          <li
+            class="bg-[#efeffb] rounded-xl text-[#5a63d3] py-2.5 px-4 mr-2.5 lg:transition-all lg:duration-500 lg:hover:-translate-y-2 lg:hover:text-white lg:hover:bg-[#5a63d3]"
+          >
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          </li>
+          <li
+            class="bg-[#efeffb] rounded-xl text-[#5a63d3] py-2.5 px-4 mr-2.5 lg:transition-all lg:duration-500 lg:hover:-translate-y-2 lg:hover:text-white lg:hover:bg-[#5a63d3]"
+          >
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </li>
+          <li
+            class="bg-[#efeffb] rounded-xl text-[#5a63d3] py-2.5 px-4 mr-2.5 lg:transition-all lg:duration-500 lg:hover:-translate-y-2 lg:hover:text-white lg:hover:bg-[#5a63d3]"
+          >
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <a
+      class="hidden md:hidden lg:flex lg:justify-center lg:items-center lg:fixed lg:right-5 lg:bottom-5 lg:w-[50px] lg:h-[50px] lg:border-2 lg:border-[#5a63d3] lg:rounded-full lg:transition-colors lg:duration-400 lg:ease-in-out lg:hover:bg-[#5a63d3] lg:hover:text-white"
+      href="#header"
+      ><i class="fa-solid fa-angle-up font-bold"></i
+    ></a>
+  </body>
+</html>
